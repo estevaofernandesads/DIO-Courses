@@ -22,14 +22,26 @@ public class Class005 {
         System.out.printf("%d & %d = %d (representação binária %s)%n", value3, value3, result2, binaryResult2);
 
         /*
+
             0 = false
             1 = true
 
             Operator Chore:
-            ^ se os números são iguais ele retorna 0 e se forem diferentes retorna 1
+            ^ se os números são iguais ele retorna 0 e se forem diferentes retorna 1;
 
             Operator Complement:
-            ~ todos os valores que são 0 se torna 1 e os 1 se torna 0
+            ~ todos os valores que são 0 se torna 1 e os 1 se torna 0;
+
+            Left Shift Operator:
+            << serve para deslocar os bits para esquerda e deixa os números vazios;
+
+            Right Shift Operator:
+            >> serve para deslocar os bits para a direita, e verifica
+            o ultimo número a esqueda e coloca se for positivo 0 e se for negativo 1;
+
+            Unsigned Shift Operator:
+            >>>  or <<< serve para mover igual aos outros mas adicionar o zero indiferente;
+
         */
     }
 }
