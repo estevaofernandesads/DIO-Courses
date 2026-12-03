@@ -1,3 +1,5 @@
+package Ex001ToEx010;
+
 import java.util.Scanner;
 
 public class Ex002 {

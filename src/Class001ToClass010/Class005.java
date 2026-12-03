@@ -1,3 +1,5 @@
+package Class001ToClass010;
+
 public class Class005 {
 
     public static void main(String[] args) {

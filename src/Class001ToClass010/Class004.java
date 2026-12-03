@@ -1,3 +1,5 @@
+package Class001ToClass010;
+
 import java.util.Scanner;
 
 public class Class004 {
